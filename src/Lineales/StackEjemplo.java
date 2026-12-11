@@ -29,12 +29,13 @@ private boolean validar(String c){
         } else if (ch == ')' || ch == ']' || ch == '}') {
             if (s.isEmpty()) return false;
             char u = s.pop();
-            
+            if ((ch == ')' && u != '(') ||
+                (ch == ']' && u != '[') ||
+                (ch == '}' && u != '{')) return false;
         }
     }
-
+    return s.isEmpty();
 }
-
 
 
     private void runEjemplo3(){
