@@ -1,19 +1,39 @@
-## Getting Started
+# icc-est-u2-lineales
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Estructuras de datos lineales en Java.
+Integrante: Evelyn Mayancela
 
-## Folder Structure
+## Estructura
 
-The workspace contains two folders by default, where:
+```
+src/
+├── App.java
+├── models/
+│   └── Person.java
+└── stacks/
+    ├── StacksEjemplos.java
+    ├── demos/
+    │   ├── StacksDemos.java
+    │   ├── StackDemo1.java
+    │   ├── StackDemo2.java
+    │   └── StackDemo3.java
+    └── exercises/
+        ├── StacksEjercicios.java
+        ├── StackEjercicio1.java
+        ├── StackEjercicio2.java
+        ├── StackEjercicio3.java
+        ├── StackEjercicio5.java
+        ├── StackEjercicio7.java
+        ├── StackEjercicio9.java
+        └── StackEjercicio12.java
+```
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Contenido
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Ejemplos: pilas en clase
+- Demos: delimitadores, inversión de palabras, posfija
+- Ejercicios: 3.01, 3.02, 3.03, 3.05, 3.07, 3.09, 3.12
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Ejecución
 
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
-"# icc-est-u2-lineales" 
+Ejecutar "App.java".
