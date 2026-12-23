@@ -18,9 +18,6 @@ public class QueueEjemplos {
     runEjemplo4();
     
     }
-    
-
-
     private void runEjemplo4() {
         Queue<Person> colaFifo = new ArrayDeque<>();
         Queue<Person> colaPriority = new PriorityQueue<>(
@@ -48,8 +45,6 @@ public class QueueEjemplos {
         }
     }
 
-
-
     private void runEjemplo3() {
         Queue<Integer> colaFifo = new ArrayDeque<>();
         Queue<Integer> colaPriority = new PriorityQueue<>();
@@ -73,7 +68,6 @@ public class QueueEjemplos {
         Queue<Integer> colaArrayQueue = new ArrayDeque<>();
         colaArrayQueue.offer(8);
         colaArrayQueue.poll();
-
     }
 
     private void runEjemplo1(){
