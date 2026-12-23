@@ -69,16 +69,12 @@ public class QueueEjemplos {
         System.out.println();
     }
 
-
-
     private void runEjemplo2(){
         Queue<Integer> colaArrayQueue = new ArrayDeque<>();
         colaArrayQueue.offer(8);
         colaArrayQueue.poll();
 
     }
-
-
 
     private void runEjemplo1(){
 
@@ -101,9 +97,5 @@ public class QueueEjemplos {
 
         colaLinkedList.peek();
         colaArrayDeque.peek();
-
-
     }
-    
-    
 }
