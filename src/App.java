@@ -7,10 +7,10 @@ import queue.exercises.QueueExercises3;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        //StackEjemplo stackEjemplo = new StackEjemplo();
-        //new StacksDemos();
-        //new StacksEjercicios();
-        //new QueueEjemplos();
+        StackEjemplo stackEjemplo = new StackEjemplo();
+        new StacksDemos();
+        new StacksEjercicios();
+        new QueueEjemplos();
         new QueueExercises();
         new QueueExercises3();
     }
